@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>エモット｜日記が三日坊主で続かない人のための、カワウソの日記アプリ</title>
+<meta name="description" content="エモットは、日記が三日坊主で続かない人のためのiPhone向け日記アプリです。気分をえらぶだけ、ひとこと話すだけで、カワウソが今日の日記にまとめて、前向きなひとことをくれます。">
+<link rel="canonical" href="https://emot-app.jp/">
+<meta name="apple-itunes-app" content="app-id=6749499375, affiliate-data=pt=128035361&ct=web_banner">
+<meta property="og:type" content="website">
+<meta property="og:title" content="エモット｜日記が三日坊主で続かない人のための、カワウソの日記アプリ">
+<meta property="og:description" content="気分をえらぶだけ、ひとこと話すだけ。カワウソが今日の日記にまとめて、前向きなひとことをくれます。">
+<meta property="og:url" content="https://emot-app.jp/">
+<meta property="og:image" content="https://emot-app.jp/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="エモット">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="ja_JP">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff8ee;--card:#fff;--ink:#4a3a2c;--sub:#7d6a58;--brown:#a8643a;--line:#f0e2cf;--accent:#e8894a;--soft:#fdeed9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;font-weight:500;line-height:1.8;font-size:16px;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brown)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.narrow{max-width:720px;margin-left:auto;margin-right:auto}
+header.top{display:flex;align-items:center;gap:10px;padding:16px 20px;max-width:1040px;margin:0 auto}
+header.top img{width:36px;height:36px;border-radius:9px}
+header.top b{font-weight:900;font-size:18px}
+header.top a{margin-left:auto;font-size:13px;font-weight:700;text-decoration:none;background:var(--ink);color:#fff;padding:7px 14px;border-radius:99px}
+
+.hero{text-align:center;padding:16px 0 0}
+.tag{display:inline-block;background:var(--soft);color:var(--brown);font-weight:700;font-size:14px;padding:4px 16px;border-radius:99px}
+h1{font-size:28px;line-height:1.45;font-weight:900;margin:14px 0 10px;letter-spacing:.02em}
+h1 span{display:inline-block}
+.lead{font-size:16px;margin:0;color:var(--sub)}
+.cta{display:inline-flex;background:var(--accent);color:#fff;text-decoration:none;font-weight:900;font-size:17px;padding:14px 30px;border-radius:99px;box-shadow:0 6px 0 #c96f35;margin:22px 0 4px}
+.cta:active{transform:translateY(3px);box-shadow:0 3px 0 #c96f35}
+.note{font-size:13px;color:var(--sub);margin:8px 0 0}
+.ph{border:7px solid #3f3229;border-radius:34px;background:#3f3229;box-shadow:0 14px 30px rgba(90,60,30,.18)}
+.stage{position:relative;width:250px;margin:26px auto 0}
+.stage .ph{width:226px}
+.stage .otter{position:absolute;right:-52px;bottom:-8px;width:124px}
+
+section{padding:56px 0 0}
+h2{font-size:22px;font-weight:900;line-height:1.5;margin:0 0 20px;text-align:center}
+.about{text-align:center;font-size:16px;margin:0}
+.info th{width:6.5em;white-space:nowrap}
+
+ul.for{list-style:none;padding:0;margin:0;display:grid;gap:10px;grid-template-columns:1fr}
+ul.for li{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px 14px 12px 44px;position:relative;font-weight:700;line-height:1.6}
+ul.for li:before{content:"";position:absolute;left:15px;top:17px;width:16px;height:9px;border-left:4px solid var(--accent);border-bottom:4px solid var(--accent);transform:rotate(-45deg);border-radius:2px}
+
+.cards{position:relative;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:6px 20px 18px;margin:0 -20px;scroll-padding:0 20px}
+.cards::-webkit-scrollbar{display:none}
+.card{flex:0 0 84%;max-width:340px;scroll-snap-align:center;background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 3px 0 #ecdcc6,0 8px 18px rgba(90,60,30,.08)}
+.card img{width:100%}
+.card .tx{padding:12px 16px 16px;text-align:left}
+.card .lb{font-size:12.5px;font-weight:900;color:#c98a1e}
+.card .pr{font-size:11px;font-weight:700;color:var(--brown);background:var(--soft);border-radius:99px;padding:1px 8px;margin-left:8px}
+.card h3{font-size:17px;font-weight:900;margin:2px 0 0;line-height:1.5}
+.dots{display:flex;justify-content:center;gap:7px;margin-top:2px}
+.dots button{width:8px;height:8px;border-radius:99px;border:0;padding:0;background:#e6d5bd;cursor:pointer;transition:width .25s,background .25s}
+.dots button.on{width:20px;background:var(--accent)}
+.cn{text-align:center;max-width:560px;margin:16px auto 0}
+@media(min-width:960px){.card{flex-basis:calc((100% - 28px)/3);max-width:none;scroll-snap-align:start}.cards{margin:0;padding:6px 0 18px;scroll-padding:0}}
+.feat{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 14px}
+.feat div{text-align:center}
+.feat .ph{width:100%;max-width:190px;margin:0 auto 12px;border-width:5px;border-radius:26px}
+.feat h3{font-size:16px;font-weight:900;margin:0 0 2px;line-height:1.5}
+.feat p{margin:0;font-size:13.5px;color:var(--sub);line-height:1.6}
+
+ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:10px;counter-reset:s}
+ol.steps li{counter-increment:s;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px 14px 14px 58px;position:relative;font-weight:900}
+ol.steps li:before{content:counter(s);position:absolute;left:14px;top:50%;margin-top:-16px;width:32px;height:32px;border-radius:50%;background:var(--brown);color:#fff;display:grid;place-items:center;line-height:1}
+
+table{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden;font-size:15px}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:2px solid var(--line);line-height:1.6}
+tr:last-child th,tr:last-child td{border-bottom:0}
+thead th{background:var(--soft);font-weight:900}
+tbody th{font-weight:700;color:var(--sub);width:1%;white-space:nowrap}
+td.e{font-weight:900}
+
+.faq details{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:0 18px;margin-bottom:10px}
+.faq summary{font-weight:900;padding:14px 26px 14px 0;cursor:pointer;list-style:none;position:relative;line-height:1.6}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"＋";position:absolute;right:0;top:14px;color:var(--brown)}
+.faq details[open] summary:after{content:"－"}
+.faq p{margin:0 0 16px}
+
+.last{text-align:center;padding:64px 0 36px}
+.last img{width:170px;margin:0 auto}
+.last h2{margin:14px 0 0}
+footer{border-top:2px solid var(--line);padding:22px 20px 40px;text-align:center;font-size:13px;color:var(--sub)}
+footer a{margin:0 8px;white-space:nowrap}
+
+@media(min-width:640px){
+  ul.for{grid-template-columns:1fr 1fr}
+  .feat{gap:28px 24px}
+  .feat .ph{max-width:210px}
+  .feat h3{font-size:18px}.feat p{font-size:14.5px}
+  ol.steps{grid-template-columns:repeat(3,1fr)}
+  ol.steps li{padding:56px 14px 16px;text-align:center}
+  ol.steps li:before{left:50%;top:14px;margin:0 0 0 -16px}
+}
+@media(min-width:900px){
+  body{font-size:17px}
+  .hero{display:grid;grid-template-columns:1fr 360px;align-items:center;gap:40px;text-align:left;padding:40px 0 0}
+  h1{font-size:42px;margin:18px 0 14px}
+  .lead{font-size:18px}
+  .stage{width:300px;margin:0 auto}
+  .stage .ph{width:270px}
+  .stage .otter{width:150px;right:-64px}
+  section{padding:88px 0 0}
+  h2{font-size:28px;margin-bottom:28px}
+  .about{font-size:18px}
+  .feat{grid-template-columns:repeat(4,1fr)}
+  .last{padding:96px 0 56px}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"エモット","alternateName":"Emot","description":"日記が三日坊主で続かない人のための、カワウソと一緒につける日記アプリ。気分をえらぶだけ、ひとこと話すだけで、カワウソが今日の日記にまとめて、前向きなひとことをくれます。","operatingSystem":"iOS 15.0以降","applicationCategory":"LifestyleApplication","inLanguage":"ja","url":"https://emot-app.jp/","image":"https://emot-app.jp/assets/icon.png","downloadUrl":"https://apps.apple.com/jp/app/id6749499375","installUrl":"https://apps.apple.com/jp/app/id6749499375","sameAs":["https://apps.apple.com/jp/app/id6749499375","https://www.instagram.com/emot_emotional/"],"featureList":["気分を1タップでえらぶだけの記録","カワウソとおはなしするだけで日記になる","日記にカワウソから前向きなひとことが届く","毎週日曜に1週間を振り返るレターが届く","日記をもとにしたカワウソからの動画","気分のカレンダーと変化のグラフ"],"dateModified":"2026-11-30","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","ratingCount":"38"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"日記がいつも三日坊主で終わります。それでも使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。忙しい日は気分を1タップでえらぶだけで記録になります。毎日書かなくても、何日か空いても大丈夫です。"}},
+{"@type":"Question","name":"何を書けばいいか分かりません。","acceptedAnswer":{"@type":"Answer","text":"今日あったことや、仕事の愚痴、モヤモヤをひとこと話しかけるだけで、カワウソが日記にまとめてくれます。"}},
+{"@type":"Question","name":"無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"気分の記録と日記は無料です。プレミアムプラン（月額580円、年額プランあり）は、はじめての方は3日間無料で試せて、いつでも解約できます。"}},
+{"@type":"Question","name":"Androidでも使えますか？","acceptedAnswer":{"@type":"Answer","text":"いまはiPhone（iOS 15.0以降）のみです。"}},
+{"@type":"Question","name":"日記はほかの人に見られますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。日記はあなただけのもので、ほかの利用者に公開されることはありません。"}},
+{"@type":"Question","name":"AIを使っていますか？","acceptedAnswer":{"@type":"Answer","text":"はい。日記をまとめるところと、カワウソのコメントにAIを使っています。"}},
+{"@type":"Question","name":"愚痴やモヤモヤを吐き出すのにも使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。人には言いにくい仕事の愚痴やモヤモヤも、カワウソに話しかけるだけで日記にまとまります。日記はほかの人には公開されません。"}},
+{"@type":"Question","name":"毎日書かないといけませんか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。気分をえらぶだけの日があっても、何日か空いても大丈夫です。つけた日はカレンダーにカワウソの表情で残ります。"}},
+{"@type":"Question","name":"カワウソからの動画とは何ですか？","acceptedAnswer":{"@type":"Answer","text":"書いた日記の内容をもとに、カワウソがあなたに話しかける短い動画です。プレミアムプランの機能で、お試し中に2日書くと1本が無料で届きます。"}},
+{"@type":"Question","name":"プレミアムプランはどうやって解約しますか？","acceptedAnswer":{"@type":"Answer","text":"iPhoneの「設定」→ いちばん上の自分の名前 →「サブスクリプション」から、いつでも解約できます。"}}
+]}
+</script>
+</head>
+<body>
+<header class="top">
+  <img src="assets/icon.png" alt="エモットのアイコン" width="36" height="36">
+  <b>エモット</b>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <span class="tag">日記が続かない、三日坊主さんへ</span>
+      <h1><span>気分をえらぶだけ。</span><span>ひとこと話すだけ。</span><br><span>カワウソとつける日記アプリ</span></h1>
+      <a class="cta" href="https://apps.apple.com/app/apple-store/id6749499375?pt=128035361&ct=web&mt=8">App Storeで無料ダウンロード</a>
+      <p class="note">iPhone用・無料ではじめられます</p>
+    </div>
+    <div class="stage">
+      <img class="ph" src="assets/screen_diary.webp" alt="エモットの日記画面。話した内容をカワウソが日記にまとめている" width="600" height="1304">
+      <img class="otter" src="assets/otter_stand_wave.webp" alt="手をふるカワウソ" width="368" height="640">
+    </div>
+  </div>
+
+  <section id="about" class="narrow">
+    <h2>エモットとは</h2>
+    <p class="about">エモット（Emot）は、日記が三日坊主で続かない人のための、iPhone向けの日記アプリです。気分をえらぶだけでも記録になり、ひとこと話せば、カワウソが日記にまとめてくれます。</p>
+  </section>
+
+  <section id="for" class="narrow">
+    <h2>こんな人に</h2>
+    <ul class="for">
+      <li>日記がいつも三日坊主で終わる</li>
+      <li>何を書けばいいか分からない</li>
+      <li>忙しくて、日記の時間がない</li>
+      <li>愚痴やモヤモヤを吐き出したい</li>
+    </ul>
+  </section>
+
+  <section id="features">
+    <h2>できること</h2>
+    <div class="cards" id="cards" tabindex="0" aria-label="できることの一覧。横にスクロールできます">
+      <div class="card">
+        <img src="assets/card_talk.webp" alt="「今日はちょっと疲れたなあ」と話しかけると、カワウソが「おつかれさま。なにがあったの？」と返している画面" width="706" height="295" loading="lazy">
+        <div class="tx"><span class="lb">書くことが浮かばない日も</span><span class="pr">プレミアム</span><h3>カワウソとおはなしするだけで日記になる</h3></div>
+      </div>
+      <div class="card">
+        <img src="assets/card_comment.webp" alt="カワウソからのひとこと「今日もよくがんばったね。小さな一歩でも、ちゃんと前に進んでるよ。」" width="706" height="295" loading="lazy">
+        <div class="tx"><span class="lb">書いたあとのお楽しみ</span><h3>日記を書くと、前向きになれるひとことがもらえる</h3></div>
+      </div>
+      <div class="card">
+        <img src="assets/card_video.webp" alt="カワウソが手紙を読む動画のサムネイル。お試し中は1本無料" width="706" height="295" loading="lazy">
+        <div class="tx"><span class="lb">つづけるごほうび</span><span class="pr">プレミアム</span><h3>お試し中に2日書くと、カワウソから動画が届く</h3></div>
+      </div>
+      <div class="card">
+        <img src="assets/card_letter.webp" alt="「今週のあなたへ」と書かれたレターと、ペンを持つカワウソ" width="706" height="295" loading="lazy">
+        <div class="tx"><span class="lb">週の終わりの楽しみ</span><span class="pr">プレミアム</span><h3>毎週日曜、その週を振り返るレターが届く</h3></div>
+      </div>
+      <div class="card">
+        <img src="assets/card_mood.webp" alt="今週の気分の折れ線グラフと、カワウソのひとこと「後半は、友だちと話せてやわらかくなったね」" width="706" height="295" loading="lazy">
+        <div class="tx"><span class="lb">レターの中身</span><span class="pr">プレミアム</span><h3>気分の変化と、気分が動くきっかけが分かる</h3></div>
+      </div>
+      <div class="card">
+        <img src="assets/card_values.webp" alt="レターの例。あなたの素敵なところ「人の話を、最後まで聞ける」、あなたの価値観「家族とすごす時間を大事にする」" width="706" height="295" loading="lazy">
+        <div class="tx"><span class="lb">レターの中身</span><span class="pr">プレミアム</span><h3>あなたの素敵なところや価値観を、カワウソが教えてくれる</h3></div>
+      </div>
+      <div class="card">
+        <img src="assets/card_noads.webp" alt="広告が表示されない日記画面と、日記を書くカワウソ" width="706" height="295" loading="lazy">
+        <div class="tx"><span class="lb">書くことに集中</span><span class="pr">プレミアム</span><h3>広告なしで、スムーズに日記を書ける</h3></div>
+      </div>
+      <div class="card">
+        <img src="assets/card_analysis.webp" alt="気分の割合の円グラフと、気分と曜日の関係の棒グラフ" width="706" height="295" loading="lazy">
+        <div class="tx"><span class="lb">もっと深く知りたいときに</span><span class="pr">プレミアム</span><h3>すべての分析がひらいて、過去までさかのぼれる</h3></div>
+      </div>
+      <div class="card">
+        <img src="assets/card_otters.webp" alt="コーヒーを飲む、ねむる、毛布にくるまるなど、いろいろなカワウソ" width="706" height="295" loading="lazy">
+        <div class="tx"><span class="lb">まいにちの楽しみ</span><span class="pr">プレミアム</span><h3>約50種類のカワウソに毎日会える</h3></div>
+      </div>
+    </div>
+    <div class="dots" id="dots" aria-hidden="true"></div>
+    <p class="note cn">気分の記録と日記は無料で使えます。「プレミアム」の付いた機能は、プレミアムプランで使えます（はじめての方は3日間無料）。</p>
+  </section>
+
+  <section id="how" class="narrow">
+    <h2>使い方は3つだけ</h2>
+    <ol class="steps">
+      <li>気分をえらぶ</li>
+      <li>ひとこと話す</li>
+      <li>日記ができあがる</li>
+    </ol>
+  </section>
+
+  <section id="diff" class="narrow">
+    <h2>ふつうの日記アプリとのちがい</h2>
+    <table>
+      <thead><tr><th></th><th>ふつうの日記</th><th>エモット</th></tr></thead>
+      <tbody>
+        <tr><th>書き方</th><td>自分で文章を書く</td><td class="e">えらぶ・話す</td></tr>
+        <tr><th>書いたあと</th><td>保存されるだけ</td><td class="e">ひとことが届く</td></tr>
+        <tr><th>書けない日</th><td>空白のまま</td><td class="e">気分だけでOK</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="price" class="narrow">
+    <h2>料金</h2>
+    <table>
+      <tbody>
+        <tr><th>無料</th><td>気分の記録と日記</td></tr>
+        <tr><th>プレミアム</th><td>月額580円（年額プランあり）。広告なし、おはなし、週間レター、カワウソからの動画 など</td></tr>
+        <tr><th>お試し</th><td>はじめての方は3日間無料</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="info" class="narrow">
+    <h2>基本情報</h2>
+    <table class="info">
+      <tbody>
+        <tr><th>アプリ名</th><td>エモット（Emot）</td></tr>
+        <tr><th>種類</th><td>日記アプリ（気分の記録・AIがまとめる日記）</td></tr>
+        <tr><th>対応</th><td>iPhone（iOS 15.0以降）</td></tr>
+        <tr><th>料金</th><td>無料（プレミアムプランあり）</td></tr>
+        <tr><th>評価</th><td>App Store 4.7（38件・2026年11月時点）</td></tr>
+        <tr><th>入手先</th><td><a href="https://apps.apple.com/app/apple-store/id6749499375?pt=128035361&ct=web_info&mt=8">App Store</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="faq narrow" id="faq">
+    <h2>よくある質問</h2>
+    <details><summary>日記がいつも三日坊主で終わります。それでも使えますか？</summary><p>はい。忙しい日は気分を1タップでえらぶだけで記録になります。毎日書かなくても、何日か空いても大丈夫です。</p></details>
+    <details><summary>何を書けばいいか分かりません。</summary><p>今日あったことや、仕事の愚痴、モヤモヤをひとこと話しかけるだけで、カワウソが日記にまとめてくれます。</p></details>
+    <details><summary>無料で使えますか？</summary><p>気分の記録と日記は無料です。プレミアムプラン（月額580円、年額プランあり）は、はじめての方は3日間無料で試せて、いつでも解約できます。</p></details>
+    <details><summary>Androidでも使えますか？</summary><p>いまはiPhone（iOS 15.0以降）のみです。</p></details>
+    <details><summary>日記はほかの人に見られますか？</summary><p>いいえ。日記はあなただけのもので、ほかの利用者に公開されることはありません。</p></details>
+    <details><summary>AIを使っていますか？</summary><p>はい。日記をまとめるところと、カワウソのコメントにAIを使っています。</p></details>
+    <details><summary>愚痴やモヤモヤを吐き出すのにも使えますか？</summary><p>はい。人には言いにくい仕事の愚痴やモヤモヤも、カワウソに話しかけるだけで日記にまとまります。日記はほかの人には公開されません。</p></details>
+    <details><summary>毎日書かないといけませんか？</summary><p>いいえ。気分をえらぶだけの日があっても、何日か空いても大丈夫です。つけた日はカレンダーにカワウソの表情で残ります。</p></details>
+    <details><summary>カワウソからの動画とは何ですか？</summary><p>書いた日記の内容をもとに、カワウソがあなたに話しかける短い動画です。プレミアムプランの機能で、お試し中に2日書くと1本が無料で届きます。</p></details>
+    <details><summary>プレミアムプランはどうやって解約しますか？</summary><p>iPhoneの「設定」→ いちばん上の自分の名前 →「サブスクリプション」から、いつでも解約できます。</p></details>
+  </section>
+
+  <div class="last">
+    <img src="assets/otter_sit_smile.webp" alt="すわって笑うカワウソ" width="640" height="634" loading="lazy">
+    <h2>今日もおつかれさま。<br>ひとことの日記から、はじめよう。</h2>
+    <a class="cta" href="https://apps.apple.com/app/apple-store/id6749499375?pt=128035361&ct=web_bottom&mt=8">App Storeで無料ダウンロード</a>
+    <p class="note">App Storeの評価 4.7（38件・2026年11月時点）</p>
+  </div>
+</main>
+
+<footer>
+  <a href="https://www.instagram.com/emot_emotional/">Instagram</a>
+  <a href="https://spectrum-polo-1c7.notion.site/Emot-Terms-of-Service-24dc0d823ff78017b811ca49fd335a5e">利用規約</a>
+  <a href="https://spectrum-polo-1c7.notion.site/Emot-Privacy-Policy-244c0d823ff780f3ac9ddad3ec5b772a">プライバシーポリシー</a>
+  <p>エモット（Emot）／最終更新 2026年11月30日</p>
+</footer>
+<script>
+(function(){var c=document.getElementById('cards'),d=document.getElementById('dots');if(!c||!d)return;
+var k=[].slice.call(c.children),stop=false,cur=0;
+k.forEach(function(_,i){var b=document.createElement('button');b.type='button';b.tabIndex=-1;b.onclick=function(){stop=true;go(i)};d.appendChild(b)});
+function wide(){return innerWidth>=960}
+function go(i){var e=k[i];c.scrollTo({left:wide()?e.offsetLeft:e.offsetLeft-(c.clientWidth-e.clientWidth)/2,behavior:'smooth'})}
+function upd(){var b=0,bd=1e9;k.forEach(function(e,i){var x=wide()?Math.abs(e.offsetLeft-c.scrollLeft):Math.abs(e.offsetLeft+e.clientWidth/2-c.scrollLeft-c.clientWidth/2);if(x<bd){bd=x;b=i}});cur=b;[].forEach.call(d.children,function(x,i){x.className=i===b?'on':''})}
+c.addEventListener('scroll',upd,{passive:true});['pointerdown','touchstart','wheel','keydown'].forEach(function(t){c.addEventListener(t,function(){stop=true},{passive:true})});
+upd();
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(function(){if(stop)return;var r=c.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;var end=c.scrollLeft+c.clientWidth>=c.scrollWidth-4;if(end){c.scrollTo({left:0,behavior:'smooth'})}else{go(Math.min(cur+1,k.length-1))}},3800);
+})();
+</script>
+</body>
+</html>
